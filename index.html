@@ -268,6 +268,23 @@ footer{background:#080808}
 
 .founder-photo{object-fit:cover;object-position:left center;aspect-ratio:4/5;}
 @media(max-width:760px){.founder-photo{aspect-ratio:4/5;object-position:left center}}
+
+/* Founder poster: show the complete image without cropping */
+img.hero-founder-photo,
+img.founder-photo {
+  display:block !important;
+  width:100% !important;
+  height:auto !important;
+  max-width:100% !important;
+  max-height:none !important;
+  min-height:0 !important;
+  aspect-ratio:auto !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+}
+@media (max-width:760px) {
+  .hero-visual { width:100% !important; max-width:100% !important; }
+}
 </style>
 </head>
 <body>
@@ -377,46 +394,3 @@ footer{background:#080808}
 <footer><div class="wrap footer-inner"><div><strong class="gold">MR MUSIC INDIA</strong><br>Music • Media • Education • Events</div><div>© 2026 MR MUSIC INDIA. All rights reserved.</div></div></footer>
 <a class="floating-contact" href="https://wa.me/917617826686?text=Hello%20MR%20CREATIVE%20INDIA%2C%20I%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" aria-label="Contact MR Music India on WhatsApp"><span class="wa-icon" aria-hidden="true">✆</span> LET'S CONNECT</a>
 </body></html>
-
-/* Ensure the complete MR MUSIC INDIA founder poster is visible */
-.hero-founder-photo,
-.founder-photo{
-  display:block;
-  width:100%;
-  height:auto;
-  max-height:none;
-  min-height:0;
-  aspect-ratio:auto;
-  object-fit:contain;
-  object-position:center;
-}
-@media(max-width:760px){
-  .hero-visual{width:100%;max-width:100%}
-  .hero-founder-photo{width:100%;max-height:none;transform:none;left:auto}
-  .founder-photo{width:100%;max-width:100%;max-height:none;aspect-ratio:auto;object-fit:contain}
-}
-
-
-/* Final override: show the complete portrait poster in both founder placements */
-img.hero-founder-photo,
-img.founder-photo {
-  display:block !important;
-  width:100% !important;
-  height:auto !important;
-  max-width:100% !important;
-  max-height:none !important;
-  min-height:0 !important;
-  aspect-ratio:auto !important;
-  object-fit:contain !important;
-  object-position:center center !important;
-}
-@media (max-width:760px) {
-  .hero-visual {width:100% !important; max-width:100% !important;}
-  img.hero-founder-photo,
-  img.founder-photo {
-    width:100% !important;
-    height:auto !important;
-    aspect-ratio:auto !important;
-    object-fit:contain !important;
-  }
-}
