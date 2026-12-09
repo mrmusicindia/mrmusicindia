@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**mrcreativeindia/mrcreativeindia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**mrmusicindia/mrmusicindia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
